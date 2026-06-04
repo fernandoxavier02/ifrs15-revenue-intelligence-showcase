@@ -73,9 +73,23 @@ Plataforma SaaS enterprise que automatiza o **modelo de 5 passos do IFRS 15** co
 
 Consulte [ARCHITECTURE.md](./ARCHITECTURE.md) para diagramas detalhados, ADRs e decisões técnicas.
 
-![Revenue Dashboard](assets/screenshots/01-revenue-dashboard.png)
+### Dashboard Executivo
+![Dashboard Executivo](assets/screenshots/01-dashboard-executivo.png)
 
-![Architecture Diagram](assets/diagrams/05-architecture-diagram.png)
+### Gestão de Contratos
+![Gestão de Contratos](assets/screenshots/02-gestao-contratos.png)
+
+### Obrigações de Performance
+![Obrigações de Performance](assets/screenshots/03-obrigacoes-performance.png)
+
+### Reconhecimento de Receita
+![Reconhecimento de Receita](assets/screenshots/04-reconhecimento-receita.png)
+
+### Análises e Insights
+![Análises e Insights](assets/screenshots/05-analises-insights.png)
+
+### Auditoria e Logs
+![Auditoria e Logs](assets/screenshots/09-auditoria-logs.png)
 
 Visão geral:
 
