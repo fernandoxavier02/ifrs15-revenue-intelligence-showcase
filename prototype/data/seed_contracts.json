@@ -1,0 +1,49 @@
+[
+  {
+    "id": 1,
+    "contract_number": "CTR-2026-00001",
+    "customer_name": "Empresa Fictícia S.A.",
+    "customer_cnpj": "00.000.000/0001-00",
+    "transaction_price": 120000.00,
+    "currency": "BRL",
+    "start_date": "2026-01-01",
+    "end_date": "2026-12-31",
+    "status": "ACTIVE",
+    "performance_obligations": [
+      {
+        "id": 1,
+        "description": "Licença SaaS Anual",
+        "standalone_selling_price": 100000.00,
+        "recognition_method": "OVER_TIME",
+        "months_to_recognize": 12
+      },
+      {
+        "id": 2,
+        "description": "Implementação e Configuração",
+        "standalone_selling_price": 25000.00,
+        "recognition_method": "POINT_IN_TIME",
+        "months_to_recognize": 1
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "contract_number": "CTR-2026-00002",
+    "customer_name": "Educação Exemplo Ltda.",
+    "customer_cnpj": "11.111.111/0001-11",
+    "transaction_price": 36000.00,
+    "currency": "BRL",
+    "start_date": "2026-01-01",
+    "end_date": "2027-06-30",
+    "status": "ACTIVE",
+    "performance_obligations": [
+      {
+        "id": 3,
+        "description": "Matrícula Curso de Pós-Graduação",
+        "standalone_selling_price": 40000.00,
+        "recognition_method": "OVER_TIME",
+        "months_to_recognize": 18
+      }
+    ]
+  }
+]
