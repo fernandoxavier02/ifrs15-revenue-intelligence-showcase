@@ -217,7 +217,7 @@ def generate_ai_report_query():
     query_rect = FancyBboxPatch((0.05, 0.72), 0.6, 0.1, boxstyle="round,pad=0.02", 
                                  facecolor='#E3F2FD', edgecolor='#1976D2', linewidth=1.5, transform=ax.transAxes)
     ax.add_patch(query_rect)
-    ax.text(0.07, 0.77, '"Mostre a receita diferida por cliente nos ultimos 6 meses,\nfiltrando apenas contratos com valor superior a R$ 50.000"',
+    ax.text(0.07, 0.77, '"Mostre a receita diferida por cliente nos últimos 6 meses,\nfiltrando apenas contratos com valor superior a R$ 50.000"',
             fontsize=10, color='#1565C0', transform=ax.transAxes, va='center')
     
     # AI badge

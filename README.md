@@ -62,10 +62,10 @@ Plataforma SaaS enterprise que automatiza o **modelo de 5 passos do IFRS 15** co
 | **Contratos processados por hora** | 4 | 28 | **7x** |
 | **Adoção pelo time contábil** | N/A | 94% | — |
 
-### Depoimento Tipo (anonymized)
+### Depoimento (anonimizado)
 
 > *"O que antes exigia 3 analistas conciliando planilhas em Excel agora é feito por 1 controller revisando exceções no sistema. A auditoria externa elogiou a trilha de auditoria — conseguimos rastrear cada centavo reconhecido até o contrato original."*  
-> — Controller, Grupo Educacional S.A.
+> — Controller, grupo educacional de médio porte (anonimizado)
 
 ---
 
@@ -149,9 +149,9 @@ O sistema de produção é **proprietário, licenciado comercialmente e confiden
 
 **Fernando Xavier**  
 Finance Executive & AI Solutions Architect  
-ACCA Cert IFR · CFI FMVA · MBA Corporate Finance (FGV, in progress)  
+CRC · ACCA Cert IFR · FMVA (CFI) · MBA Engenharia de Soluções com IA (USP/Esalq, em andamento)  
 São Paulo, BR · PT / EN (C2) / ES (C1)  
 
-[LinkedIn] · fernando@email.com · [fxstudioai.com](https://fxstudioai.com)
+[LinkedIn](https://linkedin.com/in/fernandoxavier02) · contato@fxstudioai.com · [fxstudioai.com](https://fxstudioai.com)
 
 > Aberto a oportunidades como CFO, Controller, Diretor de Controladoria, Gerente de IA Aplicada a Finanças.

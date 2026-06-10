@@ -30,7 +30,7 @@
 
 **Depoimento:**
 > *"A auditoria deste ano foi a mais tranquila em 8 anos. Conseguimos rastrear cada centavo de receita até o contrato original. O auditor externo pediu acesso read-only ao sistema e concluiu em 4 dias o que antes levava 3 semanas."*  
-> — Controller, Grupo Educacional S.A.
+> — Controller, grupo educacional de médio porte (anonimizado)
 
 ---
 
@@ -95,18 +95,18 @@ Adoção pelo Time:        █████████████████�
 
 ---
 
-## Screenshots (Placeholder)
+## Screenshots
 
-> ⚠️ Os screenshots abaixo são representações. Substitua pelos prints reais do sistema (com dados ofuscados) na pasta `assets/screenshots/`.
+> As imagens abaixo são geradas sinteticamente para demonstração visual — nenhum dado real de cliente é exposto.
 
-### Dashboard Revenue Waterfall
-![Revenue Waterfall](assets/screenshots/01-revenue-waterfall.png)
+### Dashboard Executivo
+![Dashboard Executivo](assets/screenshots/01-dashboard-executivo.png)
 
-### SSP Allocation View
-![SSP Allocation](assets/screenshots/02-ssp-allocation.png)
+### Reconhecimento de Receita
+![Reconhecimento de Receita](assets/screenshots/04-reconhecimento-receita.png)
 
-### AI-Powered Report Query
-![AI Report Query](assets/screenshots/04-ai-report-query.png)
+### Análises e Insights
+![Análises e Insights](assets/screenshots/05-analises-insights.png)
 
-### Audit Trail
-![Audit Trail](assets/screenshots/06-audit-trail.png)
+### Auditoria e Logs
+![Auditoria e Logs](assets/screenshots/09-auditoria-logs.png)
