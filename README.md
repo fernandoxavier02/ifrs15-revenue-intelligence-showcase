@@ -8,6 +8,10 @@
 
 ---
 
+*Como Head de Contabilidade e Controladoria, liderei a concepção de um sistema de reconhecimento de receita IFRS 15 embarcado na entrega contábil de um BPO multinacional. Esta vitrine demonstra o domínio do problema e o resultado de negócio — o sistema de produção é proprietário e confidencial.*
+
+---
+
 ## 🎯 O Problema de Negócio
 
 Empresas com mais de **50 contratos de cliente** gastam, em média, **3 a 5 dias úteis por mês** para:
@@ -37,16 +41,6 @@ Plataforma SaaS enterprise que automatiza o **modelo de 5 passos do IFRS 15** co
 | **Revenue Recognition** | Reconhecimento over time (output/input methods) ou point in time, com journal entries automáticas | Fechamento contábil em < 2 dias |
 | **AI-Powered Reports** | Consultas em linguagem natural: *"Mostre a receita diferida por cliente nos últimos 6 meses"* | Democratiza acesso aos dados |
 | **Audit Trail** | Rastreabilidade completa: quem alterou, quando, de que valor para que valor | Redução de 50% no tempo de auditoria |
-
-### Tecnologia Enterprise
-
-- **Frontend:** Angular 17 + Angular Material + i18n (pt-BR / en) + AG Grid + Apache ECharts
-- **Backend:** NestJS + TypeScript + Prisma ORM + Zod validation
-- **Database:** PostgreSQL 15+ com Row-Level Security (RLS) e multi-tenant isolation
-- **Auth:** OIDC (Keycloak) + JWT + RBAC (5 roles: Admin, Controller, Accountant, Treasurer, Auditor)
-- **Observability:** Pino + OpenTelemetry + Prometheus + Jaeger
-- **Infraestrutura:** Docker Compose + GitHub Actions CI/CD + Security Scanning
-- **Monorepo:** NX workspace com builds otimizados e caching
 
 ---
 
@@ -145,10 +139,25 @@ O sistema de produção é **proprietário, licenciado comercialmente e confiden
 
 ---
 
+<details>
+<summary><sub>Stack técnico (para avaliadores técnicos)</sub></summary>
+
+- **Frontend:** Angular 17 + Angular Material + i18n (pt-BR / en) + AG Grid + Apache ECharts
+- **Backend:** NestJS + TypeScript + Prisma ORM + Zod validation
+- **Database:** PostgreSQL 15+ com Row-Level Security (RLS) e multi-tenant isolation
+- **Auth:** OIDC (Keycloak) + JWT + RBAC (Admin, Controller, Accountant, Treasurer, Auditor)
+- **Observability:** Pino + OpenTelemetry + Prometheus + Jaeger
+- **Infraestrutura:** Docker Compose + GitHub Actions CI/CD
+- **Monorepo:** NX workspace
+
+</details>
+
+---
+
 ## 📬 Contato
 
 **Fernando Xavier**  
-Finance Executive & AI Solutions Architect  
+Head of Accounting & Controlling · Finance Executive & Founder @ FX Studio AI  
 CRC · ACCA Cert IFR · FMVA (CFI) · MBA Engenharia de Soluções com IA (USP/Esalq, em andamento)  
 São Paulo, BR · PT / EN (C2) / ES (C1)  
 
