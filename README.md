@@ -1,20 +1,20 @@
 # IFRS 15 Revenue Intelligence — Showcase
 
 > **Tipo:** Vitrine técnica arquitetural  
-> **Status:** Sistema de produção proprietário · Este repositório contém protótipo educacional  
+> **Status:** Protótipo público educacional com dados sintéticos
 > **Autor:** Fernando Xavier  
 > **Domínio:** Reconhecimento de Receita conforme IFRS 15 / ASC 606 / CPC 47  
 > **Licença:** Proprietário — Todos os direitos reservados. Esta vitrine é para avaliação de portfólio profissional apenas.
 
 ---
 
-*Como Head de Contabilidade e Controladoria, liderei a concepção de um sistema de reconhecimento de receita IFRS 15 embarcado na entrega contábil de um BPO multinacional. Esta vitrine demonstra o domínio do problema e o resultado de negócio — o sistema de produção é proprietário e confidencial.*
+*Esta vitrine demonstra, em um cenário sintético, como modelar contratos, obrigações de performance, alocação e schedules de reconhecimento de receita. Não representa um sistema de cliente nem publica resultados de produção.*
 
 ---
 
 ## 🎯 O Problema de Negócio
 
-Empresas com mais de **50 contratos de cliente** gastam, em média, **3 a 5 dias úteis por mês** para:
+Equipes financeiras precisam analisar contratos para:
 
 - Identificar obrigações de performance distintas em cada contrato
 - Calcular e alocar preços de transação (incluindo consideração variável)
@@ -22,50 +22,38 @@ Empresas com mais de **50 contratos de cliente** gastam, em média, **3 a 5 dias
 - Preparar journal entries e notas explicativas para auditoria
 - Rastrear modificações contratuais e seus impactos cumulativos
 
-**O erro humano em planilhas Excel** é a principal causa de reprocessamento de fechamento contábil e de findings em auditorias externas. Um ajuste de reconhecimento de receita de R$ 50 milhões pode custar milhões em retrabalho, multas regulatórias e perda de credibilidade de mercado.
+Uma implementação com regras explícitas, schedules reproduzíveis e trilha de auditoria pode reduzir dependência de planilhas e tornar exceções mais fáceis de revisar.
 
 ---
 
 ## 🏗️ A Solução
 
-Plataforma SaaS enterprise que automatiza o **modelo de 5 passos do IFRS 15** com precisão decimal, trilha de auditoria completa e **relatórios gerados por linguagem natural (NLP)**.
+Protótipo educacional que implementa o **modelo de 5 passos do IFRS 15** com dados sintéticos, alocação residual, reconhecimento point-in-time/over-time e endpoints FastAPI para inspeção.
 
 ### Funcionalidades Principais
 
 | Módulo | Descrição | Impacto |
 |---|---|---|
 | **Contract Management** | Cadastro, validação dos 5 critérios IFRS 15.9, histórico de modificações | Elimina contratos "esquecidos" no reconhecimento |
-| **Performance Obligations** | Identificação automática de bens/serviços distintos com templates por indústria | Reduz tempo de análise em 70% |
-| **Transaction Price** | Cálculo de consideração variável, componente de financiamento, descontos | Precisão de 99,9% nos cálculos |
+| **Performance Obligations** | Modelagem de bens/serviços distintos em contratos sintéticos | Regra de domínio explícita |
+| **Transaction Price** | Cálculo do preço de transação do fixture | Valores reproduzíveis |
 | **SSP Allocation** | Alocação baseada em Standalone Selling Prices (adjusted market, expected cost + margin, residual) | Conformidade com IFRS 15.73-86 |
-| **Revenue Recognition** | Reconhecimento over time (output/input methods) ou point in time, com journal entries automáticas | Fechamento contábil em < 2 dias |
-| **AI-Powered Reports** | Consultas em linguagem natural: *"Mostre a receita diferida por cliente nos últimos 6 meses"* | Democratiza acesso aos dados |
-| **Audit Trail** | Rastreabilidade completa: quem alterou, quando, de que valor para que valor | Redução de 50% no tempo de auditoria |
+| **Revenue Recognition** | Reconhecimento over time ou point in time no engine | Schedule verificável |
+| **API demonstrativa** | Endpoints para contratos, detalhes e waterfall | Exploração local via Swagger |
 
 ---
 
-## 📈 Resultados
+## 📈 Evidência pública
 
-> *Métricas baseadas em deployment em cliente do setor de educação (médio porte, 120+ contratos de matrícula).*
-
-| Métrica | Antes | Depois | Redução/Melhoria |
-|---|---|---|---|
-| **Time to Close** mensal | 5 dias úteis | 1,5 dia | **70%** |
-| **Taxa de erro** em cálculos | 2,3% | 0,08% | **96%** |
-| **Tempo de auditoria externa** | 3 semanas | 1 semana | **67%** |
-| **Contratos processados por hora** | 4 | 28 | **7x** |
-| **Adoção pelo time contábil** | N/A | 94% | — |
-
-### Depoimento (anonimizado)
-
-> *"O que antes exigia 3 analistas conciliando planilhas em Excel agora é feito por 1 controller revisando exceções no sistema. A auditoria externa elogiou a trilha de auditoria — conseguimos rastrear cada centavo reconhecido até o contrato original."*  
-> — Controller, grupo educacional de médio porte (anonimizado)
+O repositório oferece código executável, dois contratos fictícios, schedules conhecidos, endpoints documentados e testes automatizados. Não há métricas de clientes, adoção, depoimentos ou desempenho de produção declarados aqui.
 
 ---
 
 ## 🏛️ Arquitetura
 
 Consulte [ARCHITECTURE.md](./ARCHITECTURE.md) para diagramas detalhados, ADRs e decisões técnicas.
+
+Os diagramas e a stack enterprise descritos abaixo são referências arquiteturais; o código público executável é o protótipo Python descrito na seção seguinte.
 
 ### Dashboard Executivo
 ![Dashboard Executivo](assets/screenshots/01-dashboard-executivo.png)
@@ -129,26 +117,21 @@ uvicorn main:app --reload
 
 **© 2026 Fernando Xavier. Todos os direitos reservados.**
 
-O sistema de produção é **proprietário, licenciado comercialmente e confidencial**. Este repositório contém apenas:
+Este repositório contém apenas:
 - Documentação arquitetural de alto nível
-- Narrativas de caso de uso sanitizadas
 - Protótipo educacional com dados 100% fictícios
 - Imagens geradas sinteticamente para demonstração visual
 
-**Proibida** a reprodução, distribuição ou uso comercial do código de produção. Nenhum código real, dado de cliente ou lógica proprietária está exposto.
+Nenhum dado de cliente ou resultado de produção está exposto.
 
 ---
 
 <details>
 <summary><sub>Stack técnico (para avaliadores técnicos)</sub></summary>
 
-- **Frontend:** Angular 17 + Angular Material + i18n (pt-BR / en) + AG Grid + Apache ECharts
-- **Backend:** NestJS + TypeScript + Prisma ORM + Zod validation
-- **Database:** PostgreSQL 15+ com Row-Level Security (RLS) e multi-tenant isolation
-- **Auth:** OIDC (Keycloak) + JWT + RBAC (Admin, Controller, Accountant, Treasurer, Auditor)
-- **Observability:** Pino + OpenTelemetry + Prometheus + Jaeger
-- **Infraestrutura:** Docker Compose + GitHub Actions CI/CD
-- **Monorepo:** NX workspace
+- **Protótipo executável:** Python + FastAPI + Pydantic + SQLite in-memory
+- **Dados:** fixtures sintéticos em `prototype/data/seed_contracts.json`
+- **Referência arquitetural:** Angular, NestJS, PostgreSQL, RLS, OIDC, OpenTelemetry e Docker Compose são descritos como evolução possível, não como componentes deste protótipo
 
 </details>
 
@@ -156,11 +139,4 @@ O sistema de produção é **proprietário, licenciado comercialmente e confiden
 
 ## 📬 Contato
 
-**Fernando Xavier**  
-Head of Accounting & Controlling · Finance Executive & Founder @ FX Studio AI  
-CRC · ACCA Cert IFR · FMVA (CFI) · MBA Engenharia de Soluções com IA (USP/Esalq, em andamento)  
-São Paulo, BR · PT / EN (C2) / ES (C1)  
-
-[LinkedIn](https://linkedin.com/in/fernandoxavier02) · contato@fxstudioai.com · [fxstudioai.com](https://fxstudioai.com)
-
-> Aberto a oportunidades como CFO, Controller, Diretor de Controladoria, Gerente de IA Aplicada a Finanças.
+[LinkedIn](https://linkedin.com/in/fernandoxavier02) · [FX Studio AI](https://fxstudioai.com)
